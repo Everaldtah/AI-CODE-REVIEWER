@@ -1,0 +1,23 @@
+[
+  {
+    "timestamp": "2026-04-09T06:01:41.447613",
+    "issues_found": 2,
+    "fixes_generated": 1,
+    "issues": [
+      {
+        "file": "codereview/cli.py",
+        "line": 260,
+        "type": "eval_usage",
+        "severity": "CRITICAL",
+        "fix": "Avoid eval(), use safer alternatives"
+      },
+      {
+        "file": "codereview/cli.py",
+        "line": 287,
+        "type": "catch_all_except",
+        "severity": "MEDIUM",
+        "fix": "Catch specific exceptions"
+      }
+    ]
+  }
+]

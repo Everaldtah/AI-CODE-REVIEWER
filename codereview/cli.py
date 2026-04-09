@@ -284,7 +284,7 @@ def security(path, severity):
                                     'issue': description,
                                     'code': line.strip()[:80]
                                 })
-            except:
+except Exception:
                 continue
         
         if security_issues:
