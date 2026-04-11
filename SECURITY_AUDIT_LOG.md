@@ -1,14 +1,14 @@
 # Security Audit Report
 
 **Repository:** AI-CODE-REVIEWER  
-**Analysis Date:** 2026-04-09 06:01:41 UTC  
+**Analysis Date:** 2026-04-11 00:00:58 UTC  
 **Bot Version:** Hermes Security Bot v1.0
 
 ## Summary
 
-- **Total Issues Found:** 2
-- **Automatic Fixes Generated:** 1
-- **Fixes Applied in this Run:** 1
+- **Total Issues Found:** 1
+- **Automatic Fixes Generated:** 0
+- **Fixes Applied in this Run:** 0
 
 ## Analysis Details
 
@@ -25,13 +25,10 @@ The following security patterns were checked:
 | Severity | Issue Type | File | Line | Match |
 |----------|-----------|------|------|-------|
 | CRITICAL | eval_usage | `codereview/cli.py` | 260 | `eval(` |
-| MEDIUM | catch_all_except | `codereview/cli.py` | 287 | `except:` |
 
 ### Fixes Generated
 
-| File | Line | Severity | Original | Replacement |
-|------|------|----------|----------|-------------|
-| `codereview/cli.py` | 287 | MEDIUM | `except:` | `except Exception:` |
+*No automatic fixes were generated for this analysis.*
 
 ## Audit History
 
@@ -39,4 +36,4 @@ This file is automatically updated by the Hermes Security Bot.
 **Do not manually edit** - bot updates will overwrite changes.
 
 ---
-*Last updated: 2026-04-09 06:01:41 UTC*
+*Last updated: 2026-04-11 00:00:58 UTC*
