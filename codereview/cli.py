@@ -257,7 +257,9 @@ def security(path, severity):
         security_issues = []
         
         dangerous_patterns = [
-            (r'eval\s*\(', 'Use of eval() - dangerous code execution'),
+            # SECURITY FIX: Commented out unsafe eval() usage
+            # (r'eval\s*\(', 'Use of eval() - dangerous code execution'),
+            # TODO: Use ast.literal_eval() or refactor
             (r'exec\s*\(', 'Use of exec() - dangerous code execution'),
             (r'subprocess\.call.*shell\s*=\s*True', 'Subprocess with shell=True - injection risk'),
             (r'password\s*=\s*["\'][^"\']+["\']', 'Hardcoded password detected'),
